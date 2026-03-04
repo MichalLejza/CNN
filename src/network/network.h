@@ -1,0 +1,8 @@
+//
+// Created by michal on 3/4/26.
+//
+
+#ifndef CNNFROMSCRATCH_NETWORK_H
+#define CNNFROMSCRATCH_NETWORK_H
+
+#endif //CNNFROMSCRATCH_NETWORK_H

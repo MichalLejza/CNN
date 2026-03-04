@@ -1,0 +1,8 @@
+//
+// Created by michal on 3/4/26.
+//
+
+#ifndef CNNFROMSCRATCH_POOLING_H
+#define CNNFROMSCRATCH_POOLING_H
+
+#endif //CNNFROMSCRATCH_POOLING_H
