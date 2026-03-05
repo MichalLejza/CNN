@@ -1,0 +1,26 @@
+# CLion / IDE
+.idea/
+
+# CMake build directories
+cmake-build-*/
+
+# Compiled binaries
+bin/
+
+# Libraries (external dependencies)
+libs/
+
+# Dataset files
+data/
+
+# Trained model weights
+models/
+
+# Compiled object files
+*.o
+*.a
+*.so
+*.out
+
+# macOS
+.DS_Store
